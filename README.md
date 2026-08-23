@@ -97,6 +97,6 @@ This repo is for:
 
 ## 🙌 Connect With Me
 
-Made with 💻 by Himanshu Kumar 
-📩 Reach out on:  https://github.com/himanshu231204
+Made with 💻 by Shubham Kumar
+📩 Reach out on:  https://github.com/shubhamX86
 
